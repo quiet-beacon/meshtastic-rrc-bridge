@@ -1,0 +1,16 @@
+[Unit]
+Description=Bidirectional Meshtastic (MQTT) <-> Reticulum RRC Bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/meshtastic-rrc-bridge
+ExecStart=/opt/meshtastic-rrc-bridge/.venv/bin/python /opt/meshtastic-rrc-bridge/meshtastic_rrc_bridge.py --config /opt/meshtastic-rrc-bridge/config.json --foreground
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONUTF8=1
+
+[Install]
+WantedBy=multi-user.target

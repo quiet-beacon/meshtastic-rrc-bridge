@@ -1,0 +1,60 @@
+{
+  "mqtt": {
+    "host": "mqtt.meshtastic.org",
+    "port": 1883,
+    "username": "meshdev",
+    "password": "large4cats",
+    "topics": [
+      "msh/US/IL972/#"
+    ],
+    "forward_channels": [
+      "OpenComm"
+    ],
+    "channel_label": "OpenComm",
+    "psks_b64": [
+      "AA==",
+      "AQ=="
+    ],
+    "broadcast_only": true,
+    "keepalive_s": 60,
+    "use_socks5": false,
+    "socks5_host": "127.0.0.1",
+    "socks5_port": 9050,
+    "connect_timeout_s": 25,
+    "tx_enabled": true,
+    "tx_topic_prefix": "msh/US/IL972/2/e",
+    "tx_channel": "OpenComm",
+    "tx_channel_hash": 24,
+    "tx_psk_b64": "AA==",
+    "tx_hop_limit": 3,
+    "bridge_node_id": "!524e5301",
+    "bridge_long_name": "RNS-IL RRC Bridge",
+    "bridge_short_name": "RNS",
+    "announce_nodeinfo_interval_s": 10800
+  },
+  "rrc": {
+    "hub_dest_hash": "12722c66709be4fc4b983375627de1f9",
+    "dest_name": "rrc.hub",
+    "room": "meshtastic-opencomm",
+    "nick": "OpenComm-Bridge",
+    "rns_config_dir": "",
+    "hub_identity_fallback_path": "",
+    "auto_register_room": false,
+    "room_topic": "Meshtastic OpenComm Israel bidirectional bridge",
+    "room_ops": []
+  },
+  "bridge": {
+    "bidirectional": true,
+    "queue_max_size": 200,
+    "mesh_to_rrc_part_bytes": 300,
+    "rrc_to_mesh_part_bytes": 200,
+    "meshtastic_tx_ascii_only": false,
+    "max_tx_parts": 5,
+    "tx_part_delay_s": 2.0,
+    "rrc_to_mesh_rate_limit_per_minute": 12,
+    "dedup_ttl_seconds": 600,
+    "dedup_max_entries": 2000,
+    "rate_limit_per_minute": 30,
+    "max_msg_body_bytes": 340
+  }
+}

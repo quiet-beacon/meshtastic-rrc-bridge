@@ -1,0 +1,20 @@
+# Local config and runtime identity/state
+config.json
+bridge_identity
+nodes.json
+status.json
+*.pid
+*.log
+*.log.*
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets / OS files
+.env
+.DS_Store
+Thumbs.db
